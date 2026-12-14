@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="282" viewBox="18 18 250 137.6953125">
+  <g transform="translate(11.7, 56.7)">
+    <g transform="rotate(-33)">
+      <!-- thumb and palm -->
+      <!--
+      <rect width="135" height="46" rx="29" ry="29" x="74.5" y="117.5" fill="#5294d6" />
+      <rect width="46" height="23" x="74.5" y="117.5" fill="#5294d6" />
+      -->
+      <!-- combined single shape from rects above -->
+      <path fill="#5294d6" d="
+        M 74.5,117.5
+        h 106
+        a 29,23 0 0 1  29, 23
+        a 29,23 0 0 1 -29, 23
+        h -77
+        a 29,23 0 0 1 -29,-23
+        Z" />
+
+      <!-- pointer -->
+      <rect width="37.9" height="100.5" rx="21" ry="21" x="112.7" y="45" fill="#3db94b" />
+
+      <!-- middle -->
+      <rect width="37.9" height="100.5" rx="21" ry="21" x="74.5" y="45" fill="#fbbc09" />
+
+      <!-- ring -->
+      <rect width="38.0" height="100.5" rx="22" ry="22" x="36.3" y="45" fill="#ef3232" />
+
+      <!-- pinky -->
+      <rect width="36.0" height="119" rx="25" ry="25" x="0" y="0" fill="#5294d6" />
+    </g>
+  </g>
+</svg>
