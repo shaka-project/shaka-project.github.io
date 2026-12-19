@@ -1,13 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="282" viewBox="18 18 250 137.6953125">
+  <defs>
+    <!-- dark at top, light at bottom -->
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.1" stop-color="#1370a3" />
+      <stop offset="0.9" stop-color="#46b1de" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.1" stop-color="#348935" />
+      <stop offset="0.9" stop-color="#bcd21c" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.1" stop-color="#f1540f" />
+      <stop offset="0.9" stop-color="#fba706" />
+    </linearGradient>
+    <!-- blue, dark on the right (thumb tip), light on the left (palm) -->
+    <linearGradient id="blue-h" href="#blue" x1="1" y1="0" x2="0" y2="0" />
+  </defs>
+
   <g transform="translate(11.7, 56.7)">
     <g transform="rotate(-33)">
-      <!-- thumb and palm -->
       <!--
-      <rect width="135" height="46" rx="29" ry="29" x="74.5" y="117.5" fill="#5294d6" />
-      <rect width="46" height="23" x="74.5" y="117.5" fill="#5294d6" />
+      <rect width="135" height="46" rx="29" ry="29" x="74.5" y="117.5" fill="url(#blue-h)" />
+      <rect width="46" height="23" x="74.5" y="117.5" fill="url(#blue-h)" />
       -->
-      <!-- combined single shape from rects above -->
-      <path fill="#5294d6" d="
+      <!-- thumb and palm -->
+      <path fill="url(#blue-h)" d="
         M 74.5,117.5
         h 106
         a 29,23 0 0 1  29, 23
@@ -17,16 +34,16 @@
         Z" />
 
       <!-- pointer -->
-      <rect width="37.9" height="100.5" rx="21" ry="21" x="112.7" y="45" fill="#3db94b" />
+      <rect width="37.9" height="100.5" rx="21" ry="21" x="112.7" y="45" fill="url(#green)" />
 
       <!-- middle -->
-      <rect width="37.9" height="100.5" rx="21" ry="21" x="74.5" y="45" fill="#fbbc09" />
+      <rect width="37.9" height="100.5" rx="21" ry="21" x="74.5" y="45" fill="url(#orange)" />
 
       <!-- ring -->
-      <rect width="38.0" height="100.5" rx="22" ry="22" x="36.3" y="45" fill="#ef3232" />
+      <rect width="38.0" height="100.5" rx="22" ry="22" x="36.3" y="45" fill="url(#green)" />
 
       <!-- pinky -->
-      <rect width="36.0" height="119" rx="25" ry="25" x="0" y="0" fill="#5294d6" />
+      <rect width="36.0" height="119" rx="25" ry="25" x="0" y="0" fill="url(#blue)" />
     </g>
   </g>
 </svg>
